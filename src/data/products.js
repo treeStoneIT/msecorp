@@ -159,6 +159,7 @@ export const products = [
         description: 'Adhesive, screw holes or both, for doors, walls, panels and equipment.',
       },
     ],
+    related: ['fire-route-signs', 'parking-signs', 'lamacoid-labels'],
     faqs: [
       {
         q: 'Why use engraved safety signs instead of printed ones?',
@@ -302,6 +303,7 @@ export const products = [
         description: 'Office door name plates and desk plates, including holders that let you swap names as staff change.',
       },
     ],
+    related: ['building-signs', 'braille-signs', 'washroom-signs'],
     faqs: [
       {
         q: 'Can you make a full set of signs for a new building?',
@@ -310,6 +312,278 @@ export const products = [
       {
         q: 'Can directional signs include braille?',
         a: 'Room ID and stairwell signs can include raised text and braille. See our braille and tactile signs for details.',
+      },
+    ],
+  },
+  {
+    slug: 'parking-signs',
+    name: 'Parking signs',
+    navName: 'Parking signs',
+    summary: 'Customer parking, time limit, no overnight parking and tow away signs for private lots, plazas and buildings.',
+    metaTitle: 'Custom Parking Signs in Toronto | Modern Sign & Engraving',
+    metaDescription:
+      'Custom parking signs for private property in Toronto: customer parking only, time limits, no overnight parking, no parking and tow away signs with your wording.',
+    eyebrow: 'Parking & property',
+    headline: 'Custom parking signs for private property in Toronto',
+    intro:
+      'Clear parking signs keep your lot available for the people it is meant for. We make customer parking, time limit, no parking and tow away signs with your exact wording, so drivers know the rules before they leave their car.',
+    image: {
+      slug: 'img-0050',
+      alt: 'Red and white private property sign on a post in a parking lot reading customer parking only, 1 hour limit, no overnight parking, with a tow away warning and a Toronto Municipal Code Chapter 915 reference',
+    },
+    largeGallery: true,
+    gallery: [
+      {
+        slug: 'img-0074',
+        alt: 'Red and white fire route no parking any time sign with a tow away warning and a double-headed arrow, mounted on a stucco wall',
+      },
+    ],
+    usesHeading: 'Common signs',
+    uses: [
+      'Customer parking only',
+      'Private property parking',
+      'Time limit parking',
+      'No overnight parking',
+      'No parking and tow away zones',
+      'Fire route no parking',
+    ],
+    options: [
+      {
+        name: 'Your wording',
+        description:
+          'The rules for your lot in your words: who may park, time limits, overnight rules, tow away warnings and the by-law reference your enforcement company asks for.',
+      },
+      {
+        name: 'Clear layouts',
+        description:
+          'The most important words, such as customer parking only, set large and bold, with time limits and warnings in contrasting bands that are easy to read from a car.',
+      },
+      {
+        name: 'Mounting',
+        description: 'Pre-drilled holes for mounting on a post, a fence or the face of your building.',
+      },
+      {
+        name: 'Matching sets',
+        description: 'One sign for a single space, or a matching set for every entrance, row and wall of your property.',
+      },
+    ],
+    details: [
+      {
+        heading: 'Parking signs that spell out the rules',
+        paragraphs: [
+          'A good parking sign answers every question a driver has in a few seconds: who can park here, for how long, and what happens if they do not follow the rules. The customer parking sign above does exactly that, with a one-hour limit, no overnight parking and a clear tow away warning.',
+          'Private property parking signs in Toronto often include the by-law they are enforced under, such as Toronto Municipal Code Chapter 915 on the sign shown here. If your parking enforcement company or property manager needs specific wording, send it to us and we will lay it out exactly as written.',
+        ],
+      },
+      {
+        heading: 'No parking and fire route signs',
+        paragraphs: [
+          'Keep loading areas, entrances and emergency lanes clear with no parking and tow away zone signs. For designated fire routes, see our <a href="/fire-route-signs">fire route signs</a>, made with left, right or double-headed arrows to mark where the route begins and ends.',
+        ],
+      },
+      {
+        heading: 'Signs for the rest of your property',
+        paragraphs: [
+          'Property managers often order parking signs together with other signage. We also make <a href="/safety-signs">safety and warning signs</a> for electrical rooms and fire doors, <a href="/directional-signs">directional and room ID signs</a> for inside the building, and <a href="/building-signs">monument signs and building letters</a> for the outside.',
+        ],
+      },
+    ],
+    related: ['fire-route-signs', 'safety-signs', 'building-signs'],
+    faqs: [
+      {
+        q: 'Can you put our own wording on a parking sign?',
+        a: 'Yes. Every parking sign is made to order, so you can choose the heading, time limits, overnight rules and towing warning that fit your property.',
+      },
+      {
+        q: 'Can a parking sign include the Toronto by-law reference?',
+        a: 'Yes. We can add the municipal code reference, such as Toronto Municipal Code Chapter 915, as shown on the customer parking sign on this page. Check with your parking enforcement company or the City for the reference your property needs.',
+      },
+      {
+        q: 'Do you make fire route signs?',
+        a: 'Yes. Fire route no parking signs with tow away wording and direction arrows are one of our most common property signs. See our fire route signs page for details.',
+      },
+      {
+        q: 'What should I include when I ask for a quote?',
+        a: 'Send the wording for each sign, the quantity, the size if you know it, and where and how the signs will be mounted. A photo of the location or of an old sign you are replacing is also helpful.',
+      },
+    ],
+  },
+  {
+    slug: 'fire-route-signs',
+    name: 'Fire route signs',
+    navName: 'Fire route signs',
+    summary: 'Fire route no parking signs with tow away wording and direction arrows to keep emergency access lanes clear.',
+    metaTitle: 'Fire Route Signs in Toronto & Ontario | Modern Sign & Engraving',
+    metaDescription:
+      'Fire route no parking signs with tow away wording and left, right or double arrows. Made to order in Toronto for apartment buildings, plazas and commercial properties.',
+    eyebrow: 'Fire routes',
+    headline: 'Fire route signs that keep emergency access clear',
+    intro:
+      'A fire route only works when it stays empty. Our fire route no parking signs tell drivers, in bold red lettering, that the lane is reserved for emergency vehicles and that parked vehicles will be towed.',
+    image: {
+      slug: 'img-0074',
+      alt: 'Red and white fire route no parking any time sign reading vehicles will be towed away at owner’s expense, with a double-headed arrow, mounted on a stucco wall',
+    },
+    largeGallery: true,
+    gallery: [
+      {
+        slug: 'img-0050',
+        alt: 'Red and white customer parking only sign with a 1 hour limit and no overnight parking warning, mounted on a post in a parking lot',
+      },
+    ],
+    usesHeading: 'Common signs',
+    uses: [
+      'Fire route no parking any time',
+      'Tow away at owner’s expense warnings',
+      'Left, right and double-headed arrows',
+      'Wall and post mounted signs',
+      'Replacements for faded or damaged signs',
+    ],
+    options: [
+      {
+        name: 'Direction arrows',
+        description:
+          'Left, right or double-headed arrows to show drivers where the fire route begins, ends or continues along a wall.',
+      },
+      {
+        name: 'Wording',
+        description:
+          'Fire route and no parking any time headings, tow away warnings and a municipal by-law reference when your fire route designation requires one.',
+      },
+      {
+        name: 'Mounting',
+        description: 'Pre-drilled holes for mounting on a building wall, a post or a fence.',
+      },
+      {
+        name: 'Made to your specification',
+        description: 'Send us the sign requirements from your fire route designation and we will make the signs to match.',
+      },
+    ],
+    details: [
+      {
+        heading: 'Fire route signs in Toronto and Ontario',
+        paragraphs: [
+          'In Toronto, fire routes are designated under Toronto Municipal Code Chapter 880, Fire Routes, which sets out the sign design and how signs are installed along the route. Other Ontario municipalities have their own fire route by-laws with similar rules.',
+          'Before ordering, check your fire route approval, the by-law for your city, or the notes from your fire inspection. Send us those requirements and your site plan, and we will make fire route signs that match.',
+        ],
+      },
+      {
+        heading: 'Replacing old fire route signs',
+        paragraphs: [
+          'Fire route signs that are faded, rusted or missing make the route harder to enforce. Send us a photo of your existing signs and we can make matching replacements, so every sign along the route looks the same.',
+        ],
+      },
+      {
+        heading: 'Related signs',
+        paragraphs: [
+          'Most properties with a fire route also need <a href="/parking-signs">parking signs</a> for customer, visitor or time limited parking. Inside the building, our <a href="/safety-signs">safety and warning signs</a> mark fire doors, fire panels and electrical rooms.',
+        ],
+      },
+    ],
+    related: ['parking-signs', 'safety-signs', 'directional-signs'],
+    faqs: [
+      {
+        q: 'Do fire route signs have to follow a by-law?',
+        a: 'Yes. Designated fire routes are governed by municipal by-laws. In Toronto, that is Municipal Code Chapter 880, Fire Routes. Your fire route approval or the by-law for your city will list the sign requirements.',
+      },
+      {
+        q: 'Which arrow do I need on a fire route sign?',
+        a: 'Arrows show where the fire route applies. Single arrows usually mark the start and end of the route, and double-headed arrows mark signs in between. Follow the layout in your fire route approval or by-law.',
+      },
+      {
+        q: 'Can you replace faded fire route signs?',
+        a: 'Yes. Send a photo and the size of your current signs and we will make replacements that match them.',
+      },
+    ],
+  },
+  {
+    slug: 'building-signs',
+    name: 'Monument signs & building letters',
+    navName: 'Monument signs & building letters',
+    summary: 'Monument sign faces, address numbers and dimensional wall letters, including dedication lettering in English and Hebrew.',
+    metaTitle: 'Monument Signs & Dimensional Letters in Toronto | Modern Sign & Engraving',
+    metaDescription:
+      'Monument signs, address numbers, dimensional building letters and dedication lettering in English and Hebrew for schools, institutions and commercial buildings in Toronto.',
+    eyebrow: 'Exterior signs',
+    headline: 'Monument signs and dimensional letters for your building',
+    intro:
+      'Your building sign is often the first thing visitors see. We make monument sign faces, address numbers and dimensional wall letters that identify your building from the street, including dedication lettering in English and Hebrew.',
+    image: {
+      slug: 'img-3699',
+      alt: 'Round Toronto Cheder sign with a logo and English and Hebrew lettering on a dark brick monument base with the address 475 Patricia Avenue, in front of a black iron fence',
+    },
+    largeGallery: true,
+    gallery: [
+      {
+        slug: 'img-3956',
+        alt: 'White dimensional letters on a dark brick wall forming a family dedication in English and Hebrew, by their children and grandchildren',
+      },
+      {
+        slug: 'img-3960',
+        alt: 'Wide view of a dark brick school building with white English and Hebrew dedication lettering on the wall between two sets of windows',
+      },
+    ],
+    usesHeading: 'What we make',
+    uses: [
+      'Monument and ground sign faces',
+      'Building names and logos',
+      'Address numbers',
+      'Dimensional wall letters',
+      'Dedication and donor lettering',
+      'English and Hebrew lettering',
+    ],
+    options: [
+      {
+        name: 'English and Hebrew',
+        description: 'Lettering in English, Hebrew or both, laid out together so a bilingual sign or dedication reads naturally in each language.',
+      },
+      {
+        name: 'Logos and emblems',
+        description: 'Your logo, crest or emblem reproduced on the sign face alongside the name of your building or organization.',
+      },
+      {
+        name: 'Dimensional letters',
+        description: 'Individual letters mounted directly on brick or other wall surfaces, so the building itself becomes the background.',
+      },
+      {
+        name: 'Sized for the distance',
+        description: 'Letters and numbers sized to be read from the sidewalk, the street or across the parking lot.',
+      },
+    ],
+    details: [
+      {
+        heading: 'Monument signs',
+        paragraphs: [
+          'A monument sign sits at ground level near the entrance to your property and names the building before visitors reach the door. The Toronto Cheder sign above pairs a round sign face with the school’s logo and name in English and Hebrew, and adds the street address so visitors and deliveries find the right entrance.',
+        ],
+      },
+      {
+        heading: 'Dimensional letters and dedications',
+        paragraphs: [
+          'Dimensional letters are cut out individually and mounted on the wall, so each letter stands on its own against the brick. They are a lasting way to name a building, wing or room, or to honour the donors and families who made it possible, as in the English and Hebrew dedication shown here.',
+          'Send us the exact wording, including any Hebrew text, and a photo of the wall with its measurements. We will lay out the lettering to fit the space and send a proof for your approval.',
+        ],
+      },
+      {
+        heading: 'Matching signs inside the building',
+        paragraphs: [
+          'Carry the same look indoors with <a href="/directional-signs">directional and room ID signs</a>, <a href="/braille-signs">braille and tactile signs</a> for accessible rooms, and <a href="/custom-engraving">custom engraved plates</a> for offices, classrooms and donor recognition.',
+        ],
+      },
+    ],
+    related: ['directional-signs', 'braille-signs', 'custom-engraving'],
+    faqs: [
+      {
+        q: 'Can you make signs with Hebrew lettering?',
+        a: 'Yes. We make signs and dedications in Hebrew, English or both, like the school sign and wall dedication on this page. Send us the exact Hebrew text and we will set it for your approval before production.',
+      },
+      {
+        q: 'Can you add a dedication to an existing building?',
+        a: 'Yes. Dimensional letters can be added to an existing wall. Send a photo of the wall with its measurements and the wording you want, and we will lay out the dedication to fit.',
+      },
+      {
+        q: 'What should I include when I ask for a quote?',
+        a: 'Include the wording, any logo or artwork, the approximate size, photos of where the sign or letters will go, and whether you need address numbers as well.',
       },
     ],
   },
@@ -354,6 +628,7 @@ export const products = [
         description: 'A wide range of colour combinations to match your brand or existing signs.',
       },
     ],
+    related: ['building-signs', 'lamacoid-labels', 'directional-signs'],
     faqs: [
       {
         q: 'Can you match a sign we already have?',

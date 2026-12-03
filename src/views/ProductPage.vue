@@ -33,7 +33,9 @@ useSeo({
 
 const samples = allSamples[product.slug] || []
 
-const related = computed(() => products.filter((p) => p.slug !== product.slug).slice(0, 3))
+const related = computed(() =>
+  product.related ? product.related.map(findProduct) : products.filter((p) => p.slug !== product.slug).slice(0, 3),
+)
 </script>
 
 <template>
@@ -86,10 +88,26 @@ const related = computed(() => products.filter((p) => p.slug !== product.slug).s
     </div>
   </section>
 
-  <section v-if="product.gallery.length || samples.length" class="py-16 sm:py-24">
+  <section v-if="product.details" class="py-16 sm:py-24">
+    <div class="mx-auto flex max-w-7xl flex-col gap-y-12 px-6 lg:px-8">
+      <div v-for="detail in product.details" :key="detail.heading" class="grid grid-cols-1 gap-x-16 gap-y-6 lg:grid-cols-3">
+        <h2 class="text-3xl font-semibold tracking-tight text-balance text-zinc-950">{{ detail.heading }}</h2>
+        <div class="flex max-w-[65ch] flex-col gap-y-4 text-base/7 text-pretty text-zinc-600 lg:col-span-2 [&_a]:font-semibold [&_a]:text-zinc-950 [&_a]:underline [&_a]:decoration-brand-500 [&_a]:underline-offset-4 [&_a:hover]:text-brand-700">
+          <p v-for="(paragraph, index) in detail.paragraphs" :key="index" v-html="paragraph"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section v-if="product.gallery.length || samples.length" :class="['py-16 sm:py-24', product.details && 'bg-zinc-50']">
     <div class="mx-auto max-w-7xl px-6 lg:px-8">
       <h2 class="text-3xl font-semibold tracking-tight text-balance text-zinc-950">Examples</h2>
-      <ul v-if="product.gallery.length" role="list" class="mt-10 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
+      <ul v-if="product.largeGallery" role="list" class="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2">
+        <li v-for="photo in product.gallery" :key="photo.slug">
+          <SiteImage :slug="photo.slug" :alt="photo.alt" sizes="(min-width: 1280px) 600px, (min-width: 640px) 45vw, 88vw" class="aspect-[4/3] w-full rounded-2xl bg-zinc-100 object-contain p-4 outline-1 -outline-offset-1 outline-black/5" />
+        </li>
+      </ul>
+      <ul v-else-if="product.gallery.length" role="list" class="mt-10 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
         <li v-for="photo in product.gallery" :key="photo.slug">
           <SiteImage :slug="photo.slug" :alt="photo.alt" sizes="(min-width: 1024px) 300px, 45vw" class="aspect-square w-full rounded-2xl bg-zinc-100 object-contain p-4 outline-1 -outline-offset-1 outline-black/5" />
         </li>

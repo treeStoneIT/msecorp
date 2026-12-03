@@ -58,6 +58,24 @@ export const routes = [
     props: { slug: 'directional-signs' },
   },
   {
+    path: '/parking-signs',
+    name: 'parking-signs',
+    component: () => import('./views/ProductPage.vue'),
+    props: { slug: 'parking-signs' },
+  },
+  {
+    path: '/fire-route-signs',
+    name: 'fire-route-signs',
+    component: () => import('./views/ProductPage.vue'),
+    props: { slug: 'fire-route-signs' },
+  },
+  {
+    path: '/building-signs',
+    name: 'building-signs',
+    component: () => import('./views/ProductPage.vue'),
+    props: { slug: 'building-signs' },
+  },
+  {
     path: '/custom-engraving',
     name: 'custom-engraving',
     component: () => import('./views/ProductPage.vue'),
