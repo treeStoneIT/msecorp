@@ -46,6 +46,23 @@ export const products = [
         description: 'Multiple lines of text, sequential numbering and equipment IDs taken straight from your schedule or drawings.',
       },
     ],
+    details: [
+      {
+        heading: 'Lamacoid labels made from your panel schedule',
+        paragraphs: [
+          'Electrical contractors usually order lamacoid labels near the end of a job, when panel schedules and equipment IDs are final. Facility managers order them later, when a breaker is added, a transformer is replaced or an old label has gone missing. In both cases the fastest way to order is to send us the schedule, spreadsheet or drawings with the text for each label.',
+          'We engrave each label exactly as written, including sequential numbers, voltages and "fed from" lines, so the labels on the equipment match the drawings on file.',
+        ],
+      },
+      {
+        heading: 'Colour coding and sizes',
+        paragraphs: [
+          'Many projects follow a colour-coding standard so each system is easy to tell apart at a glance, for example normal power, emergency power and fire equipment. Tell us the standard your project uses and we will match the face and core colours to it.',
+          'Labels range from small breaker tags to large equipment nameplates. For hazard and warning messages on the same equipment, see our <a href="/safety-signs">safety and warning signs</a>. For one-off plates or shapes outside the usual sizes, see <a href="/custom-engraving">custom laser engraving</a>.',
+        ],
+      },
+    ],
+    related: ['safety-signs', 'directional-signs', 'custom-engraving'],
     faqs: [
       {
         q: 'What is lamacoid?',
@@ -98,6 +115,22 @@ export const products = [
         description: 'Tell us the standard or drawings your project follows, whether AODA, the Ontario Building Code or ADA, and we will make the signs to match.',
       },
     ],
+    details: [
+      {
+        heading: 'Braille signs for accessible buildings in Ontario',
+        paragraphs: [
+          'In Ontario, accessible signage is covered by the AODA and the Ontario Building Code, and many projects also reference ADA guidelines. Your architect, designer or accessibility plan will list which rooms need tactile signs and how they should be laid out. We make the signs to that specification.',
+          'A braille sign does not have to look different from the rest of your signage. We match the colours, sizes and style of your <a href="/directional-signs">room ID and directional signs</a>, so accessible signs fit in with every other door in the building.',
+        ],
+      },
+      {
+        heading: 'Planning a full set of tactile signs',
+        paragraphs: [
+          'Start with a sign schedule or floor plans that list each room number and name. Washrooms, stairwells, exits and elevators are the most common locations. For <a href="/washroom-signs">washroom signs</a>, we can combine raised pictograms with braille text, and shared rooms can use <a href="/sliding-signs">sliding occupied / vacant signs</a> alongside the room ID.',
+        ],
+      },
+    ],
+    related: ['washroom-signs', 'directional-signs', 'sliding-signs'],
     faqs: [
       {
         q: 'What is the difference between AODA and ADA signs?',
@@ -160,6 +193,21 @@ export const products = [
       },
     ],
     related: ['fire-route-signs', 'parking-signs', 'lamacoid-labels'],
+    details: [
+      {
+        heading: 'Engraved safety signs for electrical and mechanical rooms',
+        paragraphs: [
+          'Electrical rooms, mechanical rooms and plants are hard on signs. Heat, cleaning and contact with equipment make printed stickers peel and fade. The lettering on an engraved sign is cut into the material, so warnings such as live wires, do not adjust and keep clear stay readable for years.',
+          'Safety signs are often ordered together with <a href="/lamacoid-labels">lamacoid labels</a> for the panels, breakers and valves in the same room, so the colours and lettering match.',
+        ],
+      },
+      {
+        heading: 'Fire safety signs inside and outside the building',
+        paragraphs: [
+          'Inside, we make fire door keep closed signs, fire panel and electrical room access signs, and fire pump breaker warnings. Outside, our <a href="/fire-route-signs">fire route signs</a> keep emergency access lanes clear, and <a href="/parking-signs">parking signs</a> set the rules for the rest of the lot.',
+        ],
+      },
+    ],
     faqs: [
       {
         q: 'Why use engraved safety signs instead of printed ones?',
@@ -201,6 +249,22 @@ export const products = [
         description: 'Choose colours that match your door and room ID signs.',
       },
     ],
+    details: [
+      {
+        heading: 'Where sliding status signs help',
+        paragraphs: [
+          'Sliding signs work anywhere a room is shared: meeting rooms and boardrooms, counselling and treatment rooms in clinics, offices used by several staff, and classrooms. Moving the slider takes a second, and anyone walking by can see whether the room is free without knocking or opening the door.',
+          'Each sign is engraved with the room name or number and the pair of messages you choose, such as occupied / vacant or in session / available.',
+        ],
+      },
+      {
+        heading: 'Matching your other door signs',
+        paragraphs: [
+          'Sliding signs can be made in the same colours and style as your <a href="/directional-signs">room ID signs and door name plates</a>, so every door looks consistent. For single-user washrooms, a sliding occupied / vacant sign pairs well with our <a href="/washroom-signs">washroom signs</a>, and rooms that need tactile signage can also have <a href="/braille-signs">braille signs</a>.',
+        ],
+      },
+    ],
+    related: ['directional-signs', 'washroom-signs', 'braille-signs'],
     faqs: [
       {
         q: 'Where are sliding signs used?',
@@ -246,6 +310,22 @@ export const products = [
         description: 'Brushed metal look, black, white, blue and other colours to suit the space.',
       },
     ],
+    details: [
+      {
+        heading: 'Choosing washroom symbols and wording',
+        paragraphs: [
+          'Most buildings need more than one type of washroom sign. Multi-stall washrooms usually get a men or women sign, while single-user rooms often use an all-gender or universal sign, sometimes combined with the accessible symbol. Family and baby change symbols can be added wherever those facilities are available.',
+          'Signs can show pictograms alone or with words such as "Washroom" or "Universal Restroom", in a brushed metal look, black, white, blue or other colours to match the space.',
+        ],
+      },
+      {
+        heading: 'Accessible washroom signs',
+        paragraphs: [
+          'Washrooms in public and commercial buildings often need raised pictograms and braille. See our <a href="/braille-signs">braille and tactile signs</a> for details. For single-user washrooms, a <a href="/sliding-signs">sliding occupied / vacant sign</a> shows whether the room is in use, and <a href="/directional-signs">directional signs</a> point visitors to the nearest washroom.',
+        ],
+      },
+    ],
+    related: ['braille-signs', 'sliding-signs', 'directional-signs'],
     faqs: [
       {
         q: 'Do washroom signs need braille?',
@@ -304,6 +384,21 @@ export const products = [
       },
     ],
     related: ['building-signs', 'braille-signs', 'washroom-signs'],
+    details: [
+      {
+        heading: 'Signs for new buildings and renovations',
+        paragraphs: [
+          'On a new building or renovation, room numbers, stairwell signs and corridor signs are usually ordered together from the sign schedule or floor plans. Send us the list of rooms and locations and we will make a matching set, so every floor uses the same colours, sizes and lettering.',
+          'Stairwell signs with a number on each floor help people know where they are in the building, and directional arrows guide visitors through lobbies, corridors and turns in a hallway.',
+        ],
+      },
+      {
+        heading: 'Wayfinding inside and outside',
+        paragraphs: [
+          'Room ID and stairwell signs can include raised text and braille; see <a href="/braille-signs">braille and tactile signs</a>. Indoors, we also make <a href="/washroom-signs">washroom signs</a> and <a href="/sliding-signs">sliding room-status signs</a> in the same style. Outdoors, <a href="/building-signs">monument signs and building letters</a> identify the building, and <a href="/parking-signs">parking signs</a> set the rules for the lot.',
+        ],
+      },
+    ],
     faqs: [
       {
         q: 'Can you make a full set of signs for a new building?',
@@ -665,6 +760,21 @@ export const products = [
       },
     ],
     related: ['building-signs', 'lamacoid-labels', 'directional-signs'],
+    details: [
+      {
+        heading: 'What custom engraving covers',
+        paragraphs: [
+          'Custom work is anything that is not on a standard list: a plate in an unusual shape, a nameplate with your logo, large numbers or letters, a set of signs for a whole building, or a single replacement for a sign that was damaged or lost. If you have a sketch, a drawing, a photo or a logo, we can turn it into an engraved piece.',
+          'To match a sign you already have, send a photo with its size and colours and we will tell you how close we can get.',
+        ],
+      },
+      {
+        heading: 'Custom versions of our standard signs',
+        paragraphs: [
+          'Most custom jobs start from one of our product lines with a different size, colour or wording: <a href="/lamacoid-labels">lamacoid labels and tags</a> for equipment, <a href="/safety-signs">safety and warning signs</a>, <a href="/directional-signs">room ID and directional signs</a>, and <a href="/building-signs">dedication and building lettering</a>. Browse <a href="/products">all products</a> to find the closest starting point.',
+        ],
+      },
+    ],
     faqs: [
       {
         q: 'Can you match a sign we already have?',
