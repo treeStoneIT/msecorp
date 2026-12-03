@@ -337,6 +337,22 @@ export const products = [
         slug: 'img-0074',
         alt: 'Red and white fire route no parking any time sign with a tow away warning and a double-headed arrow, mounted on a stucco wall',
       },
+      {
+        slug: 'parking-visitor-reserved',
+        alt: 'White aluminum Private Property Visitor Parking sign with a red Reserved band, bolted to a steel post in a plaza parking lot',
+      },
+      {
+        slug: 'parking-loading-zone',
+        alt: 'No Parking Loading Zone sign, deliveries only 7 AM to 6 PM, with a red double-headed arrow, screwed to a stucco wall',
+      },
+      {
+        slug: 'parking-reserved-unit',
+        alt: 'Small green-on-white Reserved Parking Unit 12 stall sign mounted on a brick wall above a parking space',
+      },
+      {
+        slug: 'parking-ev-charging',
+        alt: 'Green-on-white EV Charging Only sign with a plug icon, on a post beside a wall-mounted EV charger',
+      },
     ],
     usesHeading: 'Common signs',
     uses: [

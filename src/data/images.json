@@ -435,6 +435,46 @@
     "width": 1280,
     "height": 1707
   },
+  "parking-visitor-reserved": {
+    "widths": [
+      320,
+      480,
+      640,
+      1024
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  "parking-loading-zone": {
+    "widths": [
+      320,
+      480,
+      640,
+      1024
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  "parking-reserved-unit": {
+    "widths": [
+      320,
+      480,
+      640,
+      1024
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  "parking-ev-charging": {
+    "widths": [
+      320,
+      480,
+      640,
+      1024
+    ],
+    "width": 1024,
+    "height": 1536
+  },
   "img-3699": {
     "widths": [
       320,
