@@ -415,6 +415,56 @@
     "width": 1920,
     "height": 1440
   },
+  "building-signs-monument-office": {
+    "widths": [
+      320,
+      480,
+      640,
+      1280
+    ],
+    "width": 1280,
+    "height": 960
+  },
+  "building-signs-address-numbers": {
+    "widths": [
+      320,
+      480,
+      640,
+      1280
+    ],
+    "width": 1280,
+    "height": 960
+  },
+  "building-signs-monument-plaza": {
+    "widths": [
+      320,
+      480,
+      640,
+      1280
+    ],
+    "width": 1280,
+    "height": 960
+  },
+  "building-signs-letters-industrial": {
+    "widths": [
+      320,
+      480,
+      640,
+      1280
+    ],
+    "width": 1280,
+    "height": 960
+  },
+  "building-signs-letters-community": {
+    "widths": [
+      320,
+      480,
+      640,
+      1280
+    ],
+    "width": 1280,
+    "height": 960
+  },
   "img-0074": {
     "widths": [
       320,

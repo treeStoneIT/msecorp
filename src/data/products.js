@@ -538,6 +538,26 @@ export const products = [
         slug: 'img-3960',
         alt: 'Wide view of a dark brick school building with white English and Hebrew dedication lettering on the wall between two sets of windows',
       },
+      {
+        slug: 'building-signs-monument-office',
+        alt: 'Rectangular monument sign on a charcoal brick base with a concrete cap, its white face reading Mapleview Business Centre, 1250 Steeles Avenue West in navy lettering, in front of an office building in autumn',
+      },
+      {
+        slug: 'building-signs-address-numbers',
+        alt: 'Brushed aluminum address numbers 2275 mounted off a tan brick wall beside a glass entrance door',
+      },
+      {
+        slug: 'building-signs-monument-plaza',
+        alt: 'Multi-tenant monument sign between two charcoal brick pillars, with Weston Commons and 3401 in green above white panels for a dental clinic, pharmacy, physiotherapy and insurance office, in front of a retail plaza',
+      },
+      {
+        slug: 'building-signs-letters-industrial',
+        alt: 'White dimensional letters reading Northline Industrial Supply on the grey metal siding above the glass entrance of an industrial unit',
+      },
+      {
+        slug: 'building-signs-letters-community',
+        alt: 'Brushed metal serif letters reading Community Centre above a glass entrance canopy, with the address number 88 to the right of the entrance on the charcoal brick wall',
+      },
     ],
     usesHeading: 'What we make',
     uses: [
