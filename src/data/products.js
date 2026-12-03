@@ -541,6 +541,22 @@ export const products = [
         slug: 'img-0050',
         alt: 'Red and white customer parking only sign with a 1 hour limit and no overnight parking warning, mounted on a post in a parking lot',
       },
+      {
+        slug: 'fire-route-no-stopping-post',
+        alt: 'Red and white Fire Route No Stopping Tow Away Zone sign with a left arrow, bolted to a steel post beside a red-painted curb in a plaza parking lot',
+      },
+      {
+        slug: 'fire-route-keep-clear-fence',
+        alt: 'Fire Route Keep Clear No Parking Any Time sign with a right arrow, mounted on a chain-link fence along a lane behind a warehouse',
+      },
+      {
+        slug: 'fire-department-connection-sign',
+        alt: 'Fire Department Connection No Parking Keep Clear sign screwed to a brick wall above a red fire department connection',
+      },
+      {
+        slug: 'fire-hydrant-no-parking-sign',
+        alt: 'No Parking Within 3 m of Fire Hydrant sign with a double arrow on a black pole next to a yellow fire hydrant at an apartment driveway',
+      },
     ],
     usesHeading: 'Common signs',
     uses: [

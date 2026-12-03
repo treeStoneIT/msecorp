@@ -535,5 +535,45 @@
     ],
     "width": 1920,
     "height": 1440
+  },
+  "fire-route-no-stopping-post": {
+    "widths": [
+      320,
+      480,
+      640,
+      1024
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  "fire-route-keep-clear-fence": {
+    "widths": [
+      320,
+      480,
+      640,
+      1024
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  "fire-department-connection-sign": {
+    "widths": [
+      320,
+      480,
+      640,
+      1024
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  "fire-hydrant-no-parking-sign": {
+    "widths": [
+      320,
+      480,
+      640,
+      1024
+    ],
+    "width": 1024,
+    "height": 1536
   }
 }
