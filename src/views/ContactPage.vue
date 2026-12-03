@@ -5,6 +5,7 @@ import { business } from '@/data/business.js'
 import { useSeo } from '@/composables/useSeo.js'
 import { localBusinessSchema, breadcrumbSchema } from '@/composables/schema.js'
 import AppIcon from '@/components/AppIcon.vue'
+import ProductDirectory from '@/components/ProductDirectory.vue'
 
 useSeo({
   title: 'Contact & Quotes | Modern Sign & Engraving Corp, Toronto',
@@ -102,6 +103,11 @@ const inputClass =
           </div>
         </form>
       </div>
+    </div>
+  </section>
+  <section class="border-t border-zinc-950/5 py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <ProductDirectory heading="Signs and labels we make" />
     </div>
   </section>
 </template>

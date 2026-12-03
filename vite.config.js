@@ -9,7 +9,7 @@ import sitemap from 'vite-plugin-sitemap'
 const routerSource = readFileSync(fileURLToPath(new URL('./src/router.js', import.meta.url)), 'utf-8')
 const dynamicRoutes = [...routerSource.matchAll(/path:\s*'([^']+)'/g)]
   .map((m) => m[1])
-  .filter((p) => p !== '/' && p !== '/404')
+  .filter((p) => p !== '/' && p !== '/404' && !p.includes(':'))
 
 const changefreq = {
   '*': 'monthly',

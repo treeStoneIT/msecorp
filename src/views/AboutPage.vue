@@ -4,6 +4,7 @@ import { useSeo } from '@/composables/useSeo.js'
 import { localBusinessSchema, breadcrumbSchema } from '@/composables/schema.js'
 import SiteImage from '@/components/SiteImage.vue'
 import CtaSection from '@/components/CtaSection.vue'
+import ProductDirectory from '@/components/ProductDirectory.vue'
 
 useSeo({
   title: 'About Us | Modern Sign & Engraving Corp, Toronto Since 1980',
@@ -31,7 +32,7 @@ const values = [
             Founded in {{ business.foundingYear }}, Modern Sign &amp; Engraving Corp has served hundreds of businesses including builders, contractors, suppliers and property managers.
           </p>
           <p>
-            We make engraved lamacoid labels and tags, braille and tactile signs, safety, washroom, sliding, directional and room ID signs, and custom laser engraving, all from our shop at {{ business.address.street }} in Toronto.
+            We make engraved lamacoid labels and tags, braille and tactile signs, safety, washroom, sliding, directional and room ID signs, parking and fire route signs, monument signs and building letters, and custom laser engraving, all from our shop at {{ business.address.street }} in Toronto.
           </p>
           <p>We are known for our personal customer service and reliability.</p>
         </div>
@@ -48,6 +49,40 @@ const values = [
           <dd class="mt-2 text-base/7 text-pretty text-zinc-600 sm:text-sm/6">{{ value.description }}</dd>
         </div>
       </dl>
+    </div>
+  </section>
+  <section class="py-16 sm:py-24">
+    <div class="mx-auto grid max-w-7xl grid-cols-1 gap-x-16 gap-y-6 px-6 lg:grid-cols-3 lg:px-8">
+      <h2 class="text-3xl font-semibold tracking-tight text-balance text-zinc-950">Who we make signs for</h2>
+      <div class="flex max-w-[65ch] flex-col gap-y-4 text-base/7 text-pretty text-zinc-600 lg:col-span-2">
+        <p>
+          Most of our work is for commercial, electrical and industrial buildings. Electrical contractors order
+          <RouterLink to="/lamacoid-labels" class="font-semibold text-zinc-950 underline decoration-brand-500 underline-offset-4 hover:text-brand-700">lamacoid labels</RouterLink>
+          for panels, transformers and valves. Builders and general contractors order full sets of
+          <RouterLink to="/directional-signs" class="font-semibold text-zinc-950 underline decoration-brand-500 underline-offset-4 hover:text-brand-700">room ID</RouterLink>,
+          <RouterLink to="/braille-signs" class="font-semibold text-zinc-950 underline decoration-brand-500 underline-offset-4 hover:text-brand-700">braille</RouterLink>
+          and
+          <RouterLink to="/washroom-signs" class="font-semibold text-zinc-950 underline decoration-brand-500 underline-offset-4 hover:text-brand-700">washroom signs</RouterLink>
+          for new buildings.
+        </p>
+        <p>
+          Property managers come to us for
+          <RouterLink to="/parking-signs" class="font-semibold text-zinc-950 underline decoration-brand-500 underline-offset-4 hover:text-brand-700">parking signs</RouterLink>,
+          <RouterLink to="/fire-route-signs" class="font-semibold text-zinc-950 underline decoration-brand-500 underline-offset-4 hover:text-brand-700">fire route signs</RouterLink>
+          and replacements for signs that have faded or gone missing. For a Toronto school, we made a
+          <RouterLink to="/building-signs" class="font-semibold text-zinc-950 underline decoration-brand-500 underline-offset-4 hover:text-brand-700">monument sign and dedication lettering</RouterLink>
+          in English and Hebrew.
+        </p>
+        <p>
+          Whatever the job, the process is the same: send us the wording, sizes, quantities and how the signs will be used, and we will make them to match. If what you need is not on a standard list, see
+          <RouterLink to="/custom-engraving" class="font-semibold text-zinc-950 underline decoration-brand-500 underline-offset-4 hover:text-brand-700">custom laser engraving</RouterLink>.
+        </p>
+      </div>
+    </div>
+  </section>
+  <section class="border-t border-zinc-950/5 py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <ProductDirectory />
     </div>
   </section>
   <CtaSection />
