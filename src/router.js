@@ -86,4 +86,9 @@ export const routes = [
     name: 'not-found',
     component: () => import('./views/NotFoundPage.vue'),
   },
+  {
+    path: '/:pathMatch(.*)*',
+    name: 'catch-all',
+    component: () => import('./views/NotFoundPage.vue'),
+  },
 ]
